@@ -1,0 +1,9 @@
+# эксп. 3, holdout: плотный поиск (один раз)
+experiment: lr3
+series: gen_holdout_dense
+variant: dense
+split: holdout
+k: 3
+budget: 2048
+max_tokens: 128
+expected_slots: 1

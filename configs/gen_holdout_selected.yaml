@@ -1,0 +1,9 @@
+# эксп. 3, holdout: вариант, выбранный на dev (selection.json), один раз
+experiment: lr3
+series: gen_holdout_selected
+variant: selected
+split: holdout
+k: 3
+budget: 2048
+max_tokens: 128
+expected_slots: 1

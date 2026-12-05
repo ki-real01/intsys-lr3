@@ -1,0 +1,2 @@
+No documents are given. You may rely on your own scientific knowledge. If you cannot decide whether the claim is true or false, answer NOINFO.
+Always use "doc_id": null and "sentences": [].

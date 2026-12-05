@@ -1,0 +1,3 @@
+Use ONLY the documents given in the user message as evidence; do not rely on your own knowledge of the topic.
+Sentences are numbered in square brackets. For SUPPORT and CONTRADICT, "doc_id" must be one of the given document ids and "sentences" must list the numbers of the sentences that support or contradict the claim.
+If the given documents do not contain enough evidence, answer NOINFO with "doc_id": null and "sentences": [].

@@ -1,0 +1,9 @@
+# проверка форматов на утверждениях train; в таблицы не входит
+experiment: lr3
+series: checks
+variant: rrf_ce
+split: train_check
+k: 3
+budget: 2048
+max_tokens: 128
+expected_slots: 1

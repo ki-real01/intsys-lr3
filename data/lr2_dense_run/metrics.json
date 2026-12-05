@@ -1,0 +1,41 @@
+{
+  "n": 90,
+  "accuracy": 0.7888888888888889,
+  "correct": 71,
+  "recall_by_class": {
+    "SUPPORT": {
+      "n": 30,
+      "correct": 20,
+      "recall": 0.6666666666666666
+    },
+    "CONTRADICT": {
+      "n": 30,
+      "correct": 27,
+      "recall": 0.9
+    },
+    "NOINFO": {
+      "n": 30,
+      "correct": 24,
+      "recall": 0.8
+    }
+  },
+  "link": {
+    "n": 60,
+    "correct": 40,
+    "rate": 0.6666666666666666
+  },
+  "contains_rationale": {
+    "n": 60,
+    "yes": 51,
+    "share": 0.85
+  },
+  "parse_status": {
+    "ok": 90
+  },
+  "unparsed": 0,
+  "mean_prompt_tokens": 1407.3,
+  "max_prompt_tokens": 2044,
+  "mean_passed_docs": 2.977777777777778,
+  "token_mismatch": 0,
+  "mean_gen_time_s": 19.904997903333314
+}

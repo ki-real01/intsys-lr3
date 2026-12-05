@@ -1,0 +1,21 @@
+# окружение
+.venv/
+__pycache__/
+.pytest_cache/
+
+# данные SciFact — по манифесту; матрица векторов — артефакт (тот же файл, что в ЛР2)
+data/scifact/
+data/index/embeddings.npy
+data/retrieval_debug/
+
+# артефакты запусков и базы (сдаются архивом)
+runs/
+runs_debug/
+mlruns/
+mlartifacts/
+mlflow.db
+lr3_artifacts.zip
+
+# методички преподавателя
+LR3_rag_retrieval.pdf
+00_course_rules.pdf

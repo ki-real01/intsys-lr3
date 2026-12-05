@@ -1,0 +1,26 @@
+# Параметры четырёх вариантов поиска и правило выбора. Зафиксированы вместе с прогнозом до опытов; после holdout не меняются.
+dense:
+  encoder: BAAI/bge-small-en-v1.5
+  revision: 5c38ec7c405ec4b44b94cc5a9bb96e735b38267a   # тот же индекс, что в ЛР2
+  top: 20
+bm25:
+  k1: 1.2
+  b: 0.75
+  tokenizer: "[a-z0-9]+ по тексту в нижнем регистре; без стемминга и стоп-слов"
+  idf: "ln(1 + (N - df + 0.5) / (df + 0.5))"
+  document: "заголовок, перевод строки и предложения аннотации через пробел"
+  top: 20
+rrf:
+  c: 60
+  depth: 20
+  top: 20
+rerank:
+  model: cross-encoder/ms-marco-MiniLM-L6-v2
+  revision: 233902d25c440f23af6f7d6e94d2946bac0bee0a
+  max_length: 512            # обрезается только документ
+  candidates: "20 кандидатов RRF"
+  batch_size: 20
+runtime:
+  torch_threads: 6
+  tie_break: "при равных оценках первым меньший doc_id"
+selection_rule: "из bm25, rrf, rrf_ce - наибольший MRR@3 на dev; при равенстве Recall@3, затем более простой (bm25 < rrf < rrf_ce)"

@@ -1,0 +1,9 @@
+# эксп. 2, dev: RRF + cross-encoder
+experiment: lr3
+series: gen_dev_rrf_ce
+variant: rrf_ce
+split: dev
+k: 3
+budget: 2048
+max_tokens: 128
+expected_slots: 1

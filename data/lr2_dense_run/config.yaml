@@ -1,0 +1,17 @@
+experiment: lr2
+series: exp1_rag_k3
+mode: rag
+k: 3
+budget: 2048
+max_tokens: 128
+split: dev
+expected_slots: 1
+endpoint_file: endpoint.yaml
+endpoint:
+  base_url: http://127.0.0.1:8080/v1
+  server_root: http://127.0.0.1:8080
+  model: Qwen3-4B-Instruct-2507
+  api_key: none
+  timeout_s: 3600
+generation:
+  temperature: 0.0
