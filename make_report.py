@@ -290,8 +290,13 @@ def main(argv=None):
                            "fixed": sum(not claims["gen_dev_rrf"][i]["correct"] and claims["gen_dev_rrf_ce"][i]["correct"] for i in changed),
                            "broken": sum(claims["gen_dev_rrf"][i]["correct"] and not claims["gen_dev_rrf_ce"][i]["correct"] for i in changed)}
     N["case_counts"] = {k: len(v) for k, v in cats.items()}
-    N["case_ids"] = {k: v[:1] for k, v in cats.items()}
-    cases = {k: record(v[0]) for k, v in cats.items() if v}
+    chosen_ids = {}  # первое по порядку утверждение категории, ещё не разобранное в другой
+    for k, v in cats.items():
+        free = [i for i in v if i not in chosen_ids.values()]
+        if free:
+            chosen_ids[k] = free[0]
+    N["case_ids"] = chosen_ids
+    cases = {k: record(i) for k, i in chosen_ids.items()}
     (out / "cases.json").write_text(json.dumps(cases, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # MRR вырос, а ответ нет: сколько утверждений получили релевантный документ выше, но ответ не изменился
@@ -369,6 +374,17 @@ def main(argv=None):
     return 0
 
 
+def spans(numbers):
+    """[0,1,2,3,5] -> «0–3, 5»."""
+    out = []
+    for n in sorted(numbers):
+        if out and n == out[-1][1] + 1:
+            out[-1][1] = n
+        else:
+            out.append([n, n])
+    return ", ".join(str(a) if a == b else f"{a}–{b}" for a, b in out)
+
+
 def render_cases(cases, corpus):
     titles = {"bm25_only": "BM25 нашёл то, что пропустил плотный поиск", "dense_only": "Плотный поиск нашёл то, что пропустил BM25",
               "rrf_changed": "RRF изменил первую тройку", "ce_changed_answer": "Переранжирование изменило ответ модели"}
@@ -384,16 +400,19 @@ def render_cases(cases, corpus):
         for d, r in c["ranks"].items():
             lines.append(f"Релевантный документ {d} («{corpus[d]['title'][:90]}»): Dense — {pos(r['dense'])}, BM25 — {pos(r['bm25'])}, "
                          f"RRF — {pos(r['rrf'])}, после переранжирования — {pos(r['rrf_ce'])}.")
+        for d, sets in c["gold_sentences"].items():
+            lines.append(f"Эталонное обоснование в {d}: предложения " + " или ".join(spans(s) for s in sets) + ".")
         for x in c["rrf_relevant_detail"]:
-            lines.append(f"Вклады RRF для {x['doc_id']}: Dense {x['contrib']['dense']:.5f} + BM25 {x['contrib']['bm25']:.5f} = {x['score']:.5f}.")
-        lines.append("Первые тройки: " + "; ".join(f"{NAMES[v]} — {', '.join(c['top3'][v]) or 'пусто'}" for v in VARIANTS) + ".")
-        if not c["relevant"]:
-            lines.append("Оценки cross-encoder первых трёх: " + ", ".join(f"{x['doc_id']}: {x['score']:.2f}" for x in c["ce_top3_detail"]) + ".")
+            lines.append(f"Вклады RRF для {x['doc_id']}: Dense {f2(x['contrib']['dense'], 5)} + BM25 {f2(x['contrib']['bm25'], 5)} = {f2(x['score'], 5)}; "
+                         "у первой тройки RRF: " + ", ".join(f"{y['doc_id']} {f2(y['score'], 5)}" for y in c["rrf_top3_detail"]) + ".")
+        lines.append("Порядок cross-encoder (оценка, место в RRF): "
+                     + ", ".join(f"{x['doc_id']} {f2(x['score'], 2)} ({x['rrf_rank']})" for x in c["ce_top3_detail"]) + ".")
         for v, a in c["answers"].items():
-            passed = "; ".join(f"{p['doc_id']} {p['sentences']}" for p in a["passed"]) or "ничего"
-            ctx = "" if a["contains"] is None else f", обоснование передано: {'да' if a['contains'] else 'нет'}"
-            lines.append(f"{NAMES[v]}: переданы {passed}{ctx}; ответ {a['pred'] or a['parse_status']} ({'верно' if a['correct'] else 'неверно'}).")
-        parts.append("\n\n".join(lines) + "\n")
+            passed = "; ".join(f"{p['doc_id']} [{spans(p['sentences'])}]" for p in a["passed"]) or "ничего"
+            ctx = "" if a["contains"] is None else f"; обоснование передано: {'да' if a['contains'] else 'нет'}"
+            link = "" if a["link"] is None else f", ссылка {'верная' if a['link'] else 'неверная'}"
+            lines.append(f"{NAMES[v]}: переданы {passed}{ctx}; ответ {a['pred'] or a['parse_status']} ({'верно' if a['correct'] else 'неверно'}{link}).")
+        parts.append("\n".join(f"- {x}" for x in lines) + "\n")
     return "\n".join(parts)
 
 

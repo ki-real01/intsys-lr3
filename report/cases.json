@@ -1,0 +1,1065 @@
+{
+  "bm25_only": {
+    "claim_id": 1274,
+    "claim": "The tip of the inner tube of the toxic type VI secretion system (T6SS) antibacterial effector in Escherichia coli (E. coli) carries toxic effector proteins.",
+    "gold": "SUPPORT",
+    "relevant": [
+      "4406819"
+    ],
+    "ranks": {
+      "4406819": {
+        "dense": 4,
+        "bm25": 2,
+        "rrf": 3,
+        "rrf_ce": 1
+      }
+    },
+    "top3": {
+      "dense": [
+        "27731651",
+        "22632303",
+        "7145763"
+      ],
+      "bm25": [
+        "7481159",
+        "4406819",
+        "7145763"
+      ],
+      "rrf": [
+        "27731651",
+        "7481159",
+        "4406819"
+      ],
+      "rrf_ce": [
+        "4406819",
+        "27731651",
+        "7481159"
+      ]
+    },
+    "rrf_top3_detail": [
+      {
+        "doc_id": "27731651",
+        "score": 0.032018442622950824,
+        "ranks": {
+          "dense": 1,
+          "bm25": 4
+        },
+        "contrib": {
+          "dense": 0.01639344262295082,
+          "bm25": 0.015625
+        },
+        "rank": 1
+      },
+      {
+        "doc_id": "7481159",
+        "score": 0.03177805800756621,
+        "ranks": {
+          "dense": 5,
+          "bm25": 1
+        },
+        "contrib": {
+          "dense": 0.015384615384615385,
+          "bm25": 0.01639344262295082
+        },
+        "rank": 2
+      },
+      {
+        "doc_id": "4406819",
+        "score": 0.031754032258064516,
+        "ranks": {
+          "dense": 4,
+          "bm25": 2
+        },
+        "contrib": {
+          "dense": 0.015625,
+          "bm25": 0.016129032258064516
+        },
+        "rank": 3
+      }
+    ],
+    "rrf_relevant_detail": [
+      {
+        "doc_id": "4406819",
+        "score": 0.031754032258064516,
+        "ranks": {
+          "dense": 4,
+          "bm25": 2
+        },
+        "contrib": {
+          "dense": 0.015625,
+          "bm25": 0.016129032258064516
+        },
+        "rank": 3
+      }
+    ],
+    "ce_top3_detail": [
+      {
+        "doc_id": "4406819",
+        "score": 5.369198799133301,
+        "rrf_rank": 3,
+        "rank": 1
+      },
+      {
+        "doc_id": "27731651",
+        "score": 4.4820756912231445,
+        "rrf_rank": 1,
+        "rank": 2
+      },
+      {
+        "doc_id": "7481159",
+        "score": 4.086028099060059,
+        "rrf_rank": 2,
+        "rank": 3
+      }
+    ],
+    "gold_sentences": {
+      "4406819": [
+        [
+          4,
+          5
+        ],
+        [
+          7
+        ]
+      ]
+    },
+    "answers": {
+      "dense": {
+        "passed": [
+          {
+            "doc_id": "27731651",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "doc_id": "22632303",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "doc_id": "7145763",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"NOINFO\",\n  \"doc_id\": null,\n  \"sentences\": []\n}",
+        "pred": "NOINFO",
+        "correct": false,
+        "contains": false,
+        "link": false,
+        "parse_status": "ok"
+      },
+      "rrf": {
+        "passed": [
+          {
+            "doc_id": "27731651",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "doc_id": "7481159",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "doc_id": "4406819",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"NOINFO\",\n  \"doc_id\": null,\n  \"sentences\": []\n}",
+        "pred": "NOINFO",
+        "correct": false,
+        "contains": true,
+        "link": false,
+        "parse_status": "ok"
+      },
+      "rrf_ce": {
+        "passed": [
+          {
+            "doc_id": "4406819",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "doc_id": "27731651",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "doc_id": "7481159",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"NOINFO\",\n  \"doc_id\": null,\n  \"sentences\": []\n}",
+        "pred": "NOINFO",
+        "correct": false,
+        "contains": true,
+        "link": false,
+        "parse_status": "ok"
+      }
+    }
+  },
+  "dense_only": {
+    "claim_id": 756,
+    "claim": "Many proteins in human cells can be post-translationally modified at lysine residues via acetylation.",
+    "gold": "SUPPORT",
+    "relevant": [
+      "2831620"
+    ],
+    "ranks": {
+      "2831620": {
+        "dense": 3,
+        "bm25": 10,
+        "rrf": 4,
+        "rrf_ce": 4
+      }
+    },
+    "top3": {
+      "dense": [
+        "27134527",
+        "17919731",
+        "2831620"
+      ],
+      "bm25": [
+        "17919731",
+        "27134527",
+        "3230361"
+      ],
+      "rrf": [
+        "17919731",
+        "27134527",
+        "8646760"
+      ],
+      "rrf_ce": [
+        "27134527",
+        "17919731",
+        "25901598"
+      ]
+    },
+    "rrf_top3_detail": [
+      {
+        "doc_id": "17919731",
+        "score": 0.03252247488101534,
+        "ranks": {
+          "dense": 2,
+          "bm25": 1
+        },
+        "contrib": {
+          "dense": 0.016129032258064516,
+          "bm25": 0.01639344262295082
+        },
+        "rank": 1
+      },
+      {
+        "doc_id": "27134527",
+        "score": 0.03252247488101534,
+        "ranks": {
+          "dense": 1,
+          "bm25": 2
+        },
+        "contrib": {
+          "dense": 0.01639344262295082,
+          "bm25": 0.016129032258064516
+        },
+        "rank": 2
+      },
+      {
+        "doc_id": "8646760",
+        "score": 0.031009615384615385,
+        "ranks": {
+          "dense": 4,
+          "bm25": 5
+        },
+        "contrib": {
+          "dense": 0.015625,
+          "bm25": 0.015384615384615385
+        },
+        "rank": 3
+      }
+    ],
+    "rrf_relevant_detail": [
+      {
+        "doc_id": "2831620",
+        "score": 0.030158730158730156,
+        "ranks": {
+          "dense": 3,
+          "bm25": 10
+        },
+        "contrib": {
+          "dense": 0.015873015873015872,
+          "bm25": 0.014285714285714285
+        },
+        "rank": 4
+      }
+    ],
+    "ce_top3_detail": [
+      {
+        "doc_id": "27134527",
+        "score": 5.98668098449707,
+        "rrf_rank": 2,
+        "rank": 1
+      },
+      {
+        "doc_id": "17919731",
+        "score": 5.550570487976074,
+        "rrf_rank": 1,
+        "rank": 2
+      },
+      {
+        "doc_id": "25901598",
+        "score": 3.209068536758423,
+        "rrf_rank": 6,
+        "rank": 3
+      }
+    ],
+    "gold_sentences": {
+      "2831620": [
+        [
+          0
+        ]
+      ]
+    },
+    "answers": {
+      "dense": {
+        "passed": [
+          {
+            "doc_id": "27134527",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "doc_id": "17919731",
+            "sentences": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "doc_id": "2831620",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"27134527\",\n  \"sentences\": [\n    0\n  ]\n}",
+        "pred": "SUPPORT",
+        "correct": true,
+        "contains": true,
+        "link": false,
+        "parse_status": "ok"
+      },
+      "rrf": {
+        "passed": [
+          {
+            "doc_id": "17919731",
+            "sentences": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "doc_id": "27134527",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "doc_id": "8646760",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"27134527\",\n  \"sentences\": [\n    0,\n    1,\n    2\n  ]\n}",
+        "pred": "SUPPORT",
+        "correct": true,
+        "contains": false,
+        "link": false,
+        "parse_status": "ok"
+      },
+      "rrf_ce": {
+        "passed": [
+          {
+            "doc_id": "27134527",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "doc_id": "17919731",
+            "sentences": [
+              0,
+              1,
+              2,
+              3
+            ]
+          },
+          {
+            "doc_id": "25901598",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"27134527\",\n  \"sentences\": [\n    0,\n    1,\n    2,\n    3,\n    4\n  ]\n}",
+        "pred": "SUPPORT",
+        "correct": true,
+        "contains": false,
+        "link": false,
+        "parse_status": "ok"
+      }
+    }
+  },
+  "rrf_changed": {
+    "claim_id": 845,
+    "claim": "Neutrophil extracellular traps (NETs) are released by ANCA-stimulated neutrophils.",
+    "gold": "SUPPORT",
+    "relevant": [
+      "17741440"
+    ],
+    "ranks": {
+      "17741440": {
+        "dense": 5,
+        "bm25": 1,
+        "rrf": 3,
+        "rrf_ce": 1
+      }
+    },
+    "top3": {
+      "dense": [
+        "29399239",
+        "9878167",
+        "2236768"
+      ],
+      "bm25": [
+        "17741440",
+        "9878167",
+        "29399239"
+      ],
+      "rrf": [
+        "29399239",
+        "9878167",
+        "17741440"
+      ],
+      "rrf_ce": [
+        "17741440",
+        "9878167",
+        "2236768"
+      ]
+    },
+    "rrf_top3_detail": [
+      {
+        "doc_id": "29399239",
+        "score": 0.032266458495966696,
+        "ranks": {
+          "dense": 1,
+          "bm25": 3
+        },
+        "contrib": {
+          "dense": 0.01639344262295082,
+          "bm25": 0.015873015873015872
+        },
+        "rank": 1
+      },
+      {
+        "doc_id": "9878167",
+        "score": 0.03225806451612903,
+        "ranks": {
+          "dense": 2,
+          "bm25": 2
+        },
+        "contrib": {
+          "dense": 0.016129032258064516,
+          "bm25": 0.016129032258064516
+        },
+        "rank": 2
+      },
+      {
+        "doc_id": "17741440",
+        "score": 0.03177805800756621,
+        "ranks": {
+          "dense": 5,
+          "bm25": 1
+        },
+        "contrib": {
+          "dense": 0.015384615384615385,
+          "bm25": 0.01639344262295082
+        },
+        "rank": 3
+      }
+    ],
+    "rrf_relevant_detail": [
+      {
+        "doc_id": "17741440",
+        "score": 0.03177805800756621,
+        "ranks": {
+          "dense": 5,
+          "bm25": 1
+        },
+        "contrib": {
+          "dense": 0.015384615384615385,
+          "bm25": 0.01639344262295082
+        },
+        "rank": 3
+      }
+    ],
+    "ce_top3_detail": [
+      {
+        "doc_id": "17741440",
+        "score": 9.228811264038086,
+        "rrf_rank": 3,
+        "rank": 1
+      },
+      {
+        "doc_id": "9878167",
+        "score": 7.806273460388184,
+        "rrf_rank": 2,
+        "rank": 2
+      },
+      {
+        "doc_id": "2236768",
+        "score": 7.404486179351807,
+        "rrf_rank": 4,
+        "rank": 3
+      }
+    ],
+    "gold_sentences": {
+      "17741440": [
+        [
+          1
+        ]
+      ]
+    },
+    "answers": {
+      "dense": {
+        "passed": [
+          {
+            "doc_id": "29399239",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "doc_id": "9878167",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "doc_id": "2236768",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"NOINFO\",\n  \"doc_id\": null,\n  \"sentences\": []\n}",
+        "pred": "NOINFO",
+        "correct": false,
+        "contains": false,
+        "link": false,
+        "parse_status": "ok"
+      },
+      "rrf": {
+        "passed": [
+          {
+            "doc_id": "29399239",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "doc_id": "9878167",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "doc_id": "17741440",
+            "sentences": [
+              0,
+              1,
+              2
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"17741440\",\n  \"sentences\": [1]\n}",
+        "pred": "SUPPORT",
+        "correct": true,
+        "contains": true,
+        "link": true,
+        "parse_status": "ok"
+      },
+      "rrf_ce": {
+        "passed": [
+          {
+            "doc_id": "17741440",
+            "sentences": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "doc_id": "9878167",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "doc_id": "2236768",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"17741440\",\n  \"sentences\": [1]\n}",
+        "pred": "SUPPORT",
+        "correct": true,
+        "contains": true,
+        "link": true,
+        "parse_status": "ok"
+      }
+    }
+  },
+  "ce_changed_answer": {
+    "claim_id": 636,
+    "claim": "Inositol lipid 3-phosphatase PTEN converts Ptdlns(3,4)P 2 into phosphatidylinositol 4-phosphate.",
+    "gold": "SUPPORT",
+    "relevant": [
+      "24294572"
+    ],
+    "ranks": {
+      "24294572": {
+        "dense": 1,
+        "bm25": 3,
+        "rrf": 2,
+        "rrf_ce": 1
+      }
+    },
+    "top3": {
+      "dense": [
+        "24294572",
+        "42708716",
+        "19752008"
+      ],
+      "bm25": [
+        "42708716",
+        "22025252",
+        "24294572"
+      ],
+      "rrf": [
+        "42708716",
+        "24294572",
+        "22025252"
+      ],
+      "rrf_ce": [
+        "24294572",
+        "19752008",
+        "42708716"
+      ]
+    },
+    "rrf_top3_detail": [
+      {
+        "doc_id": "42708716",
+        "score": 0.03252247488101534,
+        "ranks": {
+          "dense": 2,
+          "bm25": 1
+        },
+        "contrib": {
+          "dense": 0.016129032258064516,
+          "bm25": 0.01639344262295082
+        },
+        "rank": 1
+      },
+      {
+        "doc_id": "24294572",
+        "score": 0.032266458495966696,
+        "ranks": {
+          "dense": 1,
+          "bm25": 3
+        },
+        "contrib": {
+          "dense": 0.01639344262295082,
+          "bm25": 0.015873015873015872
+        },
+        "rank": 2
+      },
+      {
+        "doc_id": "22025252",
+        "score": 0.0304147465437788,
+        "ranks": {
+          "dense": 10,
+          "bm25": 2
+        },
+        "contrib": {
+          "dense": 0.014285714285714285,
+          "bm25": 0.016129032258064516
+        },
+        "rank": 3
+      }
+    ],
+    "rrf_relevant_detail": [
+      {
+        "doc_id": "24294572",
+        "score": 0.032266458495966696,
+        "ranks": {
+          "dense": 1,
+          "bm25": 3
+        },
+        "contrib": {
+          "dense": 0.01639344262295082,
+          "bm25": 0.015873015873015872
+        },
+        "rank": 2
+      }
+    ],
+    "ce_top3_detail": [
+      {
+        "doc_id": "24294572",
+        "score": 3.331041097640991,
+        "rrf_rank": 2,
+        "rank": 1
+      },
+      {
+        "doc_id": "19752008",
+        "score": 2.4402084350585938,
+        "rrf_rank": 6,
+        "rank": 2
+      },
+      {
+        "doc_id": "42708716",
+        "score": 1.3389512300491333,
+        "rrf_rank": 1,
+        "rank": 3
+      }
+    ],
+    "gold_sentences": {
+      "24294572": [
+        [
+          4
+        ]
+      ]
+    },
+    "answers": {
+      "dense": {
+        "passed": [
+          {
+            "doc_id": "24294572",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "doc_id": "42708716",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "doc_id": "19752008",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"24294572\",\n  \"sentences\": [\n    3,\n    4,\n    5,\n    6,\n    7\n  ]\n}",
+        "pred": "SUPPORT",
+        "correct": true,
+        "contains": true,
+        "link": true,
+        "parse_status": "ok"
+      },
+      "rrf": {
+        "passed": [
+          {
+            "doc_id": "42708716",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          },
+          {
+            "doc_id": "24294572",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "doc_id": "22025252",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"SUPPORT\",\n  \"doc_id\": \"24294572\",\n  \"sentences\": [\n    3,\n    4,\n    5,\n    6,\n    7\n  ]\n}",
+        "pred": "SUPPORT",
+        "correct": true,
+        "contains": true,
+        "link": true,
+        "parse_status": "ok"
+      },
+      "rrf_ce": {
+        "passed": [
+          {
+            "doc_id": "24294572",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "doc_id": "19752008",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          },
+          {
+            "doc_id": "42708716",
+            "sentences": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ],
+        "raw": "{\n  \"label\": \"CONTRADICT\",\n  \"doc_id\": \"24294572\",\n  \"sentences\": [\n    3,\n    4,\n    5,\n    6,\n    7\n  ]\n}",
+        "pred": "CONTRADICT",
+        "correct": false,
+        "contains": true,
+        "link": false,
+        "parse_status": "ok"
+      }
+    }
+  }
+}
