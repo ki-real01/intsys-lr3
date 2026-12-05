@@ -1,0 +1,57 @@
+{
+  "split": "dev",
+  "commit": "500ea6f7ed79552ea9bed8c40f793acb6c313d30",
+  "dirty_files": [],
+  "finished_at": "2026-12-05T22:56:47+07:00",
+  "n_claims": 90,
+  "cpu_load_before_pct": 9.0,
+  "cpu_load_after_pct": 10.0,
+  "torch_threads": 6,
+  "bm25_build_s": 0.39372519999960787,
+  "versions": {
+    "python": "3.12.3",
+    "openai": "3.62.2",
+    "httpx": "0.29.0",
+    "numpy": "2.5.5",
+    "pyyaml": "6.0.4",
+    "mlflow": "3.17.2",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "torch": "2.15.0+cpu",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.25.0"
+  },
+  "search_config_sha256": "dc328c0f98c81feda376ca4689b994d19c786d882c3715833c961f2cb190999f",
+  "pairs_scored": 1800,
+  "times": {
+    "dense_ms": {
+      "median": 21.716499999456573,
+      "min": 17.6233999991382,
+      "max": 241.7052999990119,
+      "n": 90
+    },
+    "bm25_ms": {
+      "median": 27.60964999833959,
+      "min": 2.013900000747526,
+      "max": 56.70599999939441,
+      "n": 90
+    },
+    "rrf_ms": {
+      "median": 0.1082500002667075,
+      "min": 0.06570000186911784,
+      "max": 0.1658000001043547,
+      "n": 90
+    },
+    "rerank_ms": {
+      "median": 1274.0479499989306,
+      "min": 948.0073000013363,
+      "max": 1515.4718000012508,
+      "n": 90
+    }
+  },
+  "dense_top5_matches_lr2": {
+    "same": 102,
+    "of": 102
+  },
+  "retrieval_sha256": "370672b65058f7c628c70d683145a91b72190813495dcace8b4fbb69208258b0"
+}
